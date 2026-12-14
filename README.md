@@ -18,9 +18,9 @@ I focus on building usable software systems, simulations, and tools that solve r
 
 ## Featured Projects
 
-### OE Chess Lab (Current project)
-A premium, interactive chess study web application featuring a schema-validated 7-tier opening curriculum, off-thread Stockfish WASM analysis, and a custom spaced-repetition training engine.
-- GitHub: https://github.com/godmode25/lotus-chess-clone
+### OE Chess (Current project)
+A premium, interactive chess study web application featuring a schema-validated opening curriculum, off-thread Stockfish WASM analysis, and a custom spaced-repetition training engine.
+- GitHub: https://github.com/godmode25/oe-chess-v3
 - Demo: https://oechess.vercel.app
 
 ### Calculator Suite
